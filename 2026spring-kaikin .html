@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Protected Page</title>
+</head>
+<body style="text-align:center; margin-top:100px; font-family:sans-serif;">
+  <h2>パスワードを入力してください</h2>
+
+  <input type="password" id="pw">
+  <button onclick="check()">送信</button>
+
+  <script>
+    function check() {
+      const password = "cheer2026";
+
+      if(document.getElementById("pw").value === password){
+        location.href = "ここにNotionのURL";
+      } else {
+        alert("パスワードが違います");
+      }
+    }
+  </script>
+</body>
+</html>
